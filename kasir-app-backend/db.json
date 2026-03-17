@@ -1,0 +1,657 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "nama": "Makanan"
+    },
+    {
+      "id": 2,
+      "nama": "Minuman"
+    },
+    {
+      "id": 3,
+      "nama": "Cemilan"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "kode": "K-01",
+      "nama": "Sate Ayam",
+      "harga": 16000,
+      "is_ready": true,
+      "gambar": "sate-ayam.jpg",
+      "category": {
+        "id": 1,
+        "nama": "Makanan"
+      }
+    },
+    {
+      "id": 2,
+      "kode": "K-02",
+      "nama": "Nasi Goreng Telur",
+      "harga": 14000,
+      "is_ready": true,
+      "gambar": "nasi-goreng-telur.jpg",
+      "category": {
+        "id": 1,
+        "nama": "Makanan"
+      }
+    },
+    {
+      "id": 3,
+      "kode": "K-03",
+      "nama": "Nasi Rames",
+      "harga": 12000,
+      "is_ready": true,
+      "gambar": "nasi-rames.jpg",
+      "category": {
+        "id": 1,
+        "nama": "Makanan"
+      }
+    },
+    {
+      "id": 4,
+      "kode": "K-04",
+      "nama": "Kentang Goreng",
+      "harga": 11000,
+      "is_ready": true,
+      "gambar": "kentang-goreng.jpg",
+      "category": {
+        "id": 3,
+        "nama": "Cemilan"
+      }
+    },
+    {
+      "id": 5,
+      "kode": "K-05",
+      "nama": "Pangsit 6 pcs",
+      "harga": 11000,
+      "is_ready": true,
+      "gambar": "pangsit.jpg",
+      "category": {
+        "id": 3,
+        "nama": "Cemilan"
+      }
+    },
+    {
+      "id": 6,
+      "kode": "K-06",
+      "nama": "Bakwan Jagung",
+      "harga": 11000,
+      "is_ready": true,
+      "gambar": "bakwan-jagung.jpg",
+      "category": {
+        "id": 3,
+        "nama": "Cemilan"
+      }
+    },
+    {
+      "id": 7,
+      "kode": "K-07",
+      "nama": "Es Teh",
+      "harga": 8000,
+      "is_ready": true,
+      "gambar": "es-teh.jpg",
+      "category": {
+        "id": 2,
+        "nama": "Minuman"
+      }
+    },
+    {
+      "id": 8,
+      "kode": "K-08",
+      "nama": "Jus Jeruk",
+      "harga": 9000,
+      "is_ready": true,
+      "gambar": "jus-jeruk.jpg",
+      "category": {
+        "id": 2,
+        "nama": "Minuman"
+      }
+    },
+    {
+      "id": 9,
+      "kode": "K-09",
+      "nama": "Kopi Susu",
+      "harga": 10000,
+      "is_ready": true,
+      "gambar": "kopi-susu.jpg",
+      "category": {
+        "id": 2,
+        "nama": "Minuman"
+      }
+    }
+  ],
+  "keranjangs": [
+    {
+      "jumlah": 1,
+      "total_harga": 14000,
+      "product": {
+        "id": 2,
+        "kode": "K-02",
+        "nama": "Nasi Goreng Telur",
+        "harga": 14000,
+        "is_ready": true,
+        "gambar": "nasi-goreng-telur.jpg",
+        "category": {
+          "id": 1,
+          "nama": "Makanan"
+        }
+      },
+      "keterangan": "telur mata sapi",
+      "id": 1
+    },
+    {
+      "jumlah": 1,
+      "total_harga": 12000,
+      "product": {
+        "id": 3,
+        "kode": "K-03",
+        "nama": "Nasi Rames",
+        "harga": 12000,
+        "is_ready": true,
+        "gambar": "nasi-rames.jpg",
+        "category": {
+          "id": 1,
+          "nama": "Makanan"
+        }
+      },
+      "keterangan": "extra kerupuk",
+      "id": 2
+    },
+    {
+      "jumlah": 1,
+      "total_harga": 16000,
+      "product": {
+        "id": 1,
+        "kode": "K-01",
+        "nama": "Sate Ayam",
+        "harga": 16000,
+        "is_ready": true,
+        "gambar": "sate-ayam.jpg",
+        "category": {
+          "id": 1,
+          "nama": "Makanan"
+        }
+      },
+      "keterangan": "tanpa ayam",
+      "id": 3
+    },
+    {
+      "jumlah": 1,
+      "total_harga": 8000,
+      "product": {
+        "id": 7,
+        "kode": "K-07",
+        "nama": "Es Teh",
+        "harga": 8000,
+        "is_ready": true,
+        "gambar": "es-teh.jpg",
+        "category": {
+          "id": 2,
+          "nama": "Minuman"
+        }
+      },
+      "id": 4
+    },
+    {
+      "jumlah": 1,
+      "total_harga": 9000,
+      "product": {
+        "id": 8,
+        "kode": "K-08",
+        "nama": "Jus Jeruk",
+        "harga": 9000,
+        "is_ready": true,
+        "gambar": "jus-jeruk.jpg",
+        "category": {
+          "id": 2,
+          "nama": "Minuman"
+        }
+      },
+      "id": 5
+    },
+    {
+      "jumlah": 1,
+      "total_harga": 10000,
+      "product": {
+        "id": 9,
+        "kode": "K-09",
+        "nama": "Kopi Susu",
+        "harga": 10000,
+        "is_ready": true,
+        "gambar": "kopi-susu.jpg",
+        "category": {
+          "id": 2,
+          "nama": "Minuman"
+        }
+      },
+      "id": 6
+    },
+    {
+      "jumlah": 1,
+      "total_harga": 11000,
+      "product": {
+        "id": 4,
+        "kode": "K-04",
+        "nama": "Kentang Goreng",
+        "harga": 11000,
+        "is_ready": true,
+        "gambar": "kentang-goreng.jpg",
+        "category": {
+          "id": 3,
+          "nama": "Cemilan"
+        }
+      },
+      "id": 7
+    },
+    {
+      "jumlah": 2,
+      "total_harga": 22000,
+      "product": {
+        "id": 5,
+        "kode": "K-05",
+        "nama": "Pangsit 6 pcs",
+        "harga": 11000,
+        "is_ready": true,
+        "gambar": "pangsit.jpg",
+        "category": {
+          "id": 3,
+          "nama": "Cemilan"
+        }
+      },
+      "keterangan": "bonuskan 1",
+      "id": 8
+    },
+    {
+      "jumlah": 1,
+      "total_harga": 11000,
+      "product": {
+        "id": 6,
+        "kode": "K-06",
+        "nama": "Bakwan Jagung",
+        "harga": 11000,
+        "is_ready": true,
+        "gambar": "bakwan-jagung.jpg",
+        "category": {
+          "id": 3,
+          "nama": "Cemilan"
+        }
+      },
+      "id": 9
+    }
+  ],
+  "pesanans": [
+    {
+      "total_bayar": 56000,
+      "menus": [
+        {
+          "jumlah": 1,
+          "total_harga": 16000,
+          "product": {
+            "id": 1,
+            "kode": "K-01",
+            "nama": "Sate Ayam",
+            "harga": 16000,
+            "is_ready": true,
+            "gambar": "sate-ayam.jpg",
+            "category": {
+              "id": 1,
+              "nama": "Makanan"
+            }
+          },
+          "id": 1
+        },
+        {
+          "jumlah": 2,
+          "total_harga": 18000,
+          "product": {
+            "id": 8,
+            "kode": "K-08",
+            "nama": "Jus Jeruk",
+            "harga": 9000,
+            "is_ready": true,
+            "gambar": "jus-jeruk.jpg",
+            "category": {
+              "id": 2,
+              "nama": "Minuman"
+            }
+          },
+          "id": 2
+        },
+        {
+          "jumlah": 1,
+          "total_harga": 11000,
+          "product": {
+            "id": 4,
+            "kode": "K-04",
+            "nama": "Kentang Goreng",
+            "harga": 11000,
+            "is_ready": true,
+            "gambar": "kentang-goreng.jpg",
+            "category": {
+              "id": 3,
+              "nama": "Cemilan"
+            }
+          },
+          "id": 3
+        },
+        {
+          "jumlah": 1,
+          "total_harga": 11000,
+          "product": {
+            "id": 6,
+            "kode": "K-06",
+            "nama": "Bakwan Jagung",
+            "harga": 11000,
+            "is_ready": true,
+            "gambar": "bakwan-jagung.jpg",
+            "category": {
+              "id": 3,
+              "nama": "Cemilan"
+            }
+          },
+          "id": 4
+        }
+      ],
+      "id": 1
+    },
+    {
+      "total_bayar": 37000,
+      "menus": [
+        {
+          "jumlah": 1,
+          "total_harga": 16000,
+          "product": {
+            "id": 1,
+            "kode": "K-01",
+            "nama": "Sate Ayam",
+            "harga": 16000,
+            "is_ready": true,
+            "gambar": "sate-ayam.jpg",
+            "category": {
+              "id": 1,
+              "nama": "Makanan"
+            }
+          },
+          "id": 1
+        },
+        {
+          "jumlah": 1,
+          "total_harga": 11000,
+          "product": {
+            "id": 4,
+            "kode": "K-04",
+            "nama": "Kentang Goreng",
+            "harga": 11000,
+            "is_ready": true,
+            "gambar": "kentang-goreng.jpg",
+            "category": {
+              "id": 3,
+              "nama": "Cemilan"
+            }
+          },
+          "id": 2
+        },
+        {
+          "jumlah": 1,
+          "total_harga": 10000,
+          "product": {
+            "id": 9,
+            "kode": "K-09",
+            "nama": "Kopi Susu",
+            "harga": 10000,
+            "is_ready": true,
+            "gambar": "kopi-susu.jpg",
+            "category": {
+              "id": 2,
+              "nama": "Minuman"
+            }
+          },
+          "id": 3
+        }
+      ],
+      "id": 2
+    },
+    {
+      "total_bayar": 28000,
+      "menus": [
+        {
+          "jumlah": 1,
+          "total_harga": 16000,
+          "product": {
+            "id": 1,
+            "kode": "K-01",
+            "nama": "Sate Ayam",
+            "harga": 16000,
+            "is_ready": true,
+            "gambar": "sate-ayam.jpg",
+            "category": {
+              "id": 1,
+              "nama": "Makanan"
+            }
+          },
+          "id": 1
+        },
+        {
+          "jumlah": 1,
+          "total_harga": 12000,
+          "product": {
+            "id": 3,
+            "kode": "K-03",
+            "nama": "Nasi Rames",
+            "harga": 12000,
+            "is_ready": true,
+            "gambar": "nasi-rames.jpg",
+            "category": {
+              "id": 1,
+              "nama": "Makanan"
+            }
+          },
+          "id": 2
+        }
+      ],
+      "id": 3
+    },
+    {
+      "total_bayar": 26000,
+      "menus": [
+        {
+          "jumlah": 1,
+          "total_harga": 12000,
+          "product": {
+            "id": 3,
+            "kode": "K-03",
+            "nama": "Nasi Rames",
+            "harga": 12000,
+            "is_ready": true,
+            "gambar": "nasi-rames.jpg",
+            "category": {
+              "id": 1,
+              "nama": "Makanan"
+            }
+          },
+          "id": 1
+        },
+        {
+          "jumlah": 1,
+          "total_harga": 14000,
+          "product": {
+            "id": 2,
+            "kode": "K-02",
+            "nama": "Nasi Goreng Telur",
+            "harga": 14000,
+            "is_ready": true,
+            "gambar": "nasi-goreng-telur.jpg",
+            "category": {
+              "id": 1,
+              "nama": "Makanan"
+            }
+          },
+          "id": 2
+        }
+      ],
+      "id": 4
+    },
+    {
+      "total_bayar": 150000,
+      "menus": [
+        {
+          "jumlah": 4,
+          "total_harga": 64000,
+          "product": {
+            "id": 1,
+            "kode": "K-01",
+            "nama": "Sate Ayam",
+            "harga": 16000,
+            "is_ready": true,
+            "gambar": "sate-ayam.jpg",
+            "category": {
+              "id": 1,
+              "nama": "Makanan"
+            }
+          },
+          "id": 1
+        },
+        {
+          "jumlah": 1,
+          "total_harga": 12000,
+          "product": {
+            "id": 3,
+            "kode": "K-03",
+            "nama": "Nasi Rames",
+            "harga": 12000,
+            "is_ready": true,
+            "gambar": "nasi-rames.jpg",
+            "category": {
+              "id": 1,
+              "nama": "Makanan"
+            }
+          },
+          "id": 2
+        },
+        {
+          "jumlah": 1,
+          "total_harga": 8000,
+          "product": {
+            "id": 7,
+            "kode": "K-07",
+            "nama": "Es Teh",
+            "harga": 8000,
+            "is_ready": true,
+            "gambar": "es-teh.jpg",
+            "category": {
+              "id": 2,
+              "nama": "Minuman"
+            }
+          },
+          "id": 3
+        },
+        {
+          "jumlah": 1,
+          "total_harga": 10000,
+          "product": {
+            "id": 9,
+            "kode": "K-09",
+            "nama": "Kopi Susu",
+            "harga": 10000,
+            "is_ready": true,
+            "gambar": "kopi-susu.jpg",
+            "category": {
+              "id": 2,
+              "nama": "Minuman"
+            }
+          },
+          "id": 4
+        },
+        {
+          "jumlah": 1,
+          "total_harga": 9000,
+          "product": {
+            "id": 8,
+            "kode": "K-08",
+            "nama": "Jus Jeruk",
+            "harga": 9000,
+            "is_ready": true,
+            "gambar": "jus-jeruk.jpg",
+            "category": {
+              "id": 2,
+              "nama": "Minuman"
+            }
+          },
+          "id": 5
+        },
+        {
+          "jumlah": 1,
+          "total_harga": 11000,
+          "product": {
+            "id": 4,
+            "kode": "K-04",
+            "nama": "Kentang Goreng",
+            "harga": 11000,
+            "is_ready": true,
+            "gambar": "kentang-goreng.jpg",
+            "category": {
+              "id": 3,
+              "nama": "Cemilan"
+            }
+          },
+          "id": 6
+        },
+        {
+          "jumlah": 1,
+          "total_harga": 11000,
+          "product": {
+            "id": 6,
+            "kode": "K-06",
+            "nama": "Bakwan Jagung",
+            "harga": 11000,
+            "is_ready": true,
+            "gambar": "bakwan-jagung.jpg",
+            "category": {
+              "id": 3,
+              "nama": "Cemilan"
+            }
+          },
+          "id": 7
+        },
+        {
+          "jumlah": 1,
+          "total_harga": 11000,
+          "product": {
+            "id": 5,
+            "kode": "K-05",
+            "nama": "Pangsit 6 pcs",
+            "harga": 11000,
+            "is_ready": true,
+            "gambar": "pangsit.jpg",
+            "category": {
+              "id": 3,
+              "nama": "Cemilan"
+            }
+          },
+          "id": 8
+        },
+        {
+          "jumlah": 1,
+          "total_harga": 14000,
+          "product": {
+            "id": 2,
+            "kode": "K-02",
+            "nama": "Nasi Goreng Telur",
+            "harga": 14000,
+            "is_ready": true,
+            "gambar": "nasi-goreng-telur.jpg",
+            "category": {
+              "id": 1,
+              "nama": "Makanan"
+            }
+          },
+          "id": 9
+        }
+      ],
+      "id": 5
+    }
+  ]
+}
